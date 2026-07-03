@@ -1,0 +1,23 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+.env/
+
+# --- IDE/Editor settings ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS specific ---
+.DS_Store
+Thumbs.db
+
+# --- Project Specific ---
+tulip.png  # Remove this if you want to track your tulip image
